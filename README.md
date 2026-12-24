@@ -1,8 +1,11 @@
 # Fusion Lists
+
 Remotely fetched lists for the [Fusion multiplayer mod](https://github.com/Lakatrazz/BONELAB-Fusion).
 
+> [!IMPORTANT]
+> This is a community-managed ban list. This means the people managing the lists are from within the community itself. Currently there is no way to appeal or report people with a form like the main list.
+
 ## Global Ban List
-### NOTE: New bans are not currently being added. The ban system is a bit messy and does not allow for temp bans, and adding bans is tedious. Bans will be updated again when there is a better reporting system, temporary bans are added, and an app is made to make adding/committing bans easier.
 
 The Global Ban List is located at [globalBans.json](globalBans.json). It contains the following information in json format:
 - Username
@@ -16,10 +19,6 @@ The Global Ban List is located at [globalBans.json](globalBans.json). It contain
 Global bans prevent the joining and hosting of Public and Private lobbies, but still allow Friends Only lobbies. Bans are reserved for only the most problematic users; smaller offenses can be handled by individual lobby bans.
 
 For someone to be globally banned, verifiable hard evidence needs to be provided by multiple sources. One source will not constitute a ban.
-
-If you would like to report someone, [submit a ban report here.](https://docs.google.com/forms/d/e/1FAIpQLScGK73O2jhOQOXtfHFahOrMZeuVfjYlKbdDPupaifjLGG_QMA/viewform?usp=sharing&ouid=101387100992631090035)
-
-If you are banned and would like to appeal, [submit an appeal here.](https://docs.google.com/forms/d/e/1FAIpQLSfqgBtc-EOxNvrtQIPJaC4W1xsrhVqe6DbxuSpvwicQBg_JMQ/viewform?usp=sharing&ouid=101387100992631090035)
 
 You can view the general Fusion rules [here](RULES.md).
 
