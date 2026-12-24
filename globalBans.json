@@ -1139,6 +1139,21 @@
           "platform": "Steam"
         }
       ]
+    },
+    {
+      "username": "One Of Us",
+      "reason": "Ban Evasion (76561198635045671)",
+      "games": [
+        {
+          "game": "BONELAB"
+        }
+      ],
+      "platforms": [
+        {
+          "platformID": 76561198086368444,
+          "platform": "Steam"
+        }
+      ]
     }
   ]
 }
